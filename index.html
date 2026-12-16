@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aryan Kumar — aryan.dev</title>
+    <meta
+      name="description"
+      content="Aryan Kumar is a Computer Science and Engineering student at IIIT Bhopal who enjoys DSA, full-stack development and AI/ML. This portfolio is presented as a Rust codebase."
+    />
+    <meta name="theme-color" content="#111318" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Aryan Kumar — aryan.dev" />
+    <meta
+      property="og:description"
+      content="A CSE student's identity, skills and projects, represented as an interactive Rust codebase."
+    />
+    <meta property="og:image" content="./og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aryan Kumar — aryan.dev" />
+    <meta
+      name="twitter:description"
+      content="A CSE student's identity, skills and projects, represented as an interactive Rust codebase."
+    />
+
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('aryan.dev:theme')
+        // Dark is the signature look; light is opt-in via the toggle.
+        document.documentElement.dataset.theme = t === 'light' ? 'light' : 'dark'
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio is an interactive React application and needs JavaScript enabled.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
