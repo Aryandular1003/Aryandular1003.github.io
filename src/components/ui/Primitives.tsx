@@ -18,7 +18,7 @@ export function ExternalLink({
 }
 
 const actionBase =
-  'group inline-flex items-center gap-2 rounded-md border px-3.5 py-2 font-mono text-[13px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60'
+  'group inline-flex items-center gap-2 rounded-md border px-3.5 py-2 font-mono text-[13px] font-medium shadow-sm transition-[color,background-color,border-color,box-shadow,transform] hover:-translate-y-px hover:shadow-md active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:shadow-sm'
 
 const actionVariants = {
   primary: 'border-accent/50 bg-accent-soft text-fg hover:border-accent',
